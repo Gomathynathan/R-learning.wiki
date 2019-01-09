@@ -1,4 +1,4 @@
-#### Function in R 
+## Function in R 
 
  Input :  nX30 matrix with normally generated values.
 
